@@ -8,9 +8,10 @@ Experience in hardware and software development at Keyence Corporation and in im
     <img src="./assets/app-card-toushin.png" width="49%" />
   </a>
   <a href="https://apps.apple.com/jp/app/%E3%81%9F%E3%82%93%E3%82%AB%E3%83%95%E3%82%A7%E3%83%AD%E3%82%B0/id6756532912">
-    <img src="./assets/app-card-brewbalance.png" width="49%" />
+    <img src="./assets/app-card-tancafe.png" width="49%" />
   </a>
 </p>
+
 ## WORK EXPERIENCE
 ・CTO / AI Engineer / Software Engineer at GramEye Inc. in Osaka, Japan (2024-Present)
 
