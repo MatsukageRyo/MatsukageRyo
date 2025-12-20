@@ -2,7 +2,15 @@
 CEO at Japan Industrial Tech Successions Inc. / CTO & General Manager of AI Development, Software Development / Master’s degree in Engineering Science, Graduate School of Osaka University
 
 Experience in hardware and software development at Keyence Corporation and in image recognition AI research and development at Mitsubishi Heavy Industries.
-
+## APPS
+<p>
+  <a href="https://apps.apple.com/jp/app/%E6%8A%95%E4%BF%A1%E3%82%B3%E3%82%B9%E3%83%88%E3%83%8E%E3%83%BC%E3%83%88/id6756260270">
+    <img src="./assets/app-card-toushin.png" width="49%" />
+  </a>
+  <a href="https://apps.apple.com/jp/app/%E3%81%9F%E3%82%93%E3%82%AB%E3%83%95%E3%82%A7%E3%83%AD%E3%82%B0/id6756532912">
+    <img src="./assets/app-card-brewbalance.png" width="49%" />
+  </a>
+</p>
 ## WORK EXPERIENCE
 ・CTO / AI Engineer / Software Engineer at GramEye Inc. in Osaka, Japan (2024-Present)
 
